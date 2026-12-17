@@ -10,3 +10,10 @@ authors:
     given-names: Gang
     affiliation: WG Solar Pte Ltd
     orcid: "https://orcid.org/0009-0005-6614-9558"
+references:
+  - type: data
+    title: "Archive of the related paper"
+    authors:
+      - family-names: Wang
+        given-names: Gang
+    doi: 10.5281/zenodo.25266274

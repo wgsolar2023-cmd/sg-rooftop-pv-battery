@@ -28,6 +28,8 @@ On 17 December 2026 the acceptance tests all passed and the nine `hourly` cases 
 
 The EMC half-hourly price files are not redistributed, and the model does not run without them. `sim/data/usep/README.md` gives the download steps; `manifest.json` in the results folder gives the checksums. See `LICENSE-NOTES.txt` for the other inputs.
 
+Archive of the paper: https://doi.org/10.5281/zenodo.25266274
+
 ## Licence and AI use
 
 Code: MIT (`LICENSE`). Third-party data keep their source terms. AI tools helped write this code; see `AI_ASSISTANCE.md`.
