@@ -1,0 +1,722 @@
+[
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 823.1189659921289,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 437.6356576785995,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 304.1437868529596,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": -2.6564973217784e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": -2.6564973217784e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": -2.6564973217784e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 969.9365920823312,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 584.4761318970511,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 449.47043839264313,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 350.42663133558773,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 350.42663133558773,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 350.42663133558773,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 823.1189659920292,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 437.63565767863275,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 304.1437868532917,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": -3.9847459826675996e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": -3.9847459826675996e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": -3.9847459826675996e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 962.6178025593416,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 577.9934716150896,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 445.7686640711946,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 378.311459337119,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 378.311459337119,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 378.311459337119,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 823.1189659923948,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 437.6356576786993,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 304.1437868533582,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": -1.3282486608892005e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": -1.3282486608892005e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": -1.3282486608892005e-10,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 956.406407928543,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 570.7574600585334,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 434.44600095586077,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 319.0436401381841,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 657.1143999999998,
+  "breakeven": 319.0436401381841,
+  "acc": true
+ },
+ {
+  "py": 2024,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 352.8892499999997,
+  "breakeven": 319.0436401381841,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 306.33357451968465,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 201.47595031404944,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 133.88158091441682,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": -2.6564973217784004e-10,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": -2.6564973217784004e-10,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": -6.641243304446001e-11,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 471.8015755895041,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 367.1007204243298,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 299.9688409600714,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 437.49274090510323,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 437.49274090510323,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "OFF",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 436.8697880912266,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 306.33357451945216,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 201.47595031391663,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 133.88158091395195,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": -5.312994643556801e-10,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": -5.312994643556801e-10,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": -6.641243304446001e-11,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 481.9253148771237,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 377.8921673012772,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 312.2774346375072,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 473.87421729883226,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 473.87421729883226,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "HOT",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 472.7116549034495,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 306.3335745192862,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 201.4759503137838,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 133.88158091405157,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": -4.6488703131122007e-10,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": -4.6488703131122007e-10,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.05,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": -2.6564973217784004e-10,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 459.2853304152489,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 354.6199829295599,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T4_WHS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 288.1153032552836,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": null,
+  "clip_value_SGD_per_MWh": null,
+  "breakeven": 412.693119578666,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 99.0,
+  "clip_value_SGD_per_MWh": 357.9969499999999,
+  "breakeven": 412.693119578666,
+  "acc": true
+ },
+ {
+  "py": 2025,
+  "arch": "RET",
+  "rho": 0.6,
+  "tariff": "T2_FIX_ECIS",
+  "clip_pct": 95.0,
+  "clip_value_SGD_per_MWh": 205.7514999999999,
+  "breakeven": 413.31844084449835,
+  "acc": true
+ }
+]

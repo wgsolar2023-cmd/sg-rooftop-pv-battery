@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.so
+.DS_Store
+sim/data/usep/*.csv
+hourly_*.npz

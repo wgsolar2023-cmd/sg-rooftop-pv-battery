@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "PV-battery sizing for Singapore commercial rooftops"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Gang
+    affiliation: WG Solar Pte Ltd
+    orcid: "https://orcid.org/0009-0005-6614-9558"

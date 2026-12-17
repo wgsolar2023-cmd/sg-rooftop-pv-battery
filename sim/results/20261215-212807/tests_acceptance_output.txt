@@ -1,0 +1,18 @@
+PASS usep2025_mean_vs_EMC 116.58
+PASS usep2024_mean_vs_EMC_within_0.2pct 163.22 (Feb 29 dropped)
+PASS pv_19yr_mean_within_2pct_of_PVcalc mean 1357.2 vs PVcalc 1370.36
+PASS pv2018_close_to_mean 1355.2
+PASS pv_centroid_12.5_13.5_SGT 13.10 h
+PASS emc_solar_centroid_close_to_pvgis 13.46 h
+PASS load_sum_OFF 
+PASS load_sum_HOT 
+PASS load_sum_RET 
+PASS office_weekend_low Sat/Wed = 0.73, Sun/Wed = 0.57 (4-5 Jan vs 1 Jan 2025)
+PASS sct_export 
+PASS tou_mean_preserved 
+PASS lp_acceptance {"finite": true, "balance_max": 1.7453177683331375e-16, "soc_max": 2.908862947221896e-17, "soc_bounds": true, "pv_bound": true, "export_le_pv": true, "simult_cd_h": 0, "simult_gx_h": 0, "obj_rel_err": 3.617375725181109e-15, "pass": true}
+PASS inject_balance_error_detected 
+PASS inject_soc_error_detected 
+PASS inject_objective_error_detected 
+PASS scale_invariance_E 212.369 vs 212.369
+FAILED: none

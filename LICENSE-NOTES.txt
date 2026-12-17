@@ -1,0 +1,6 @@
+Code (sim/*.py, addendum/*.py): MIT License, (c) 2026 Gang Wang.
+The author's results, figures and documentation: CC BY 4.0. This licence covers the author's own contribution only. Figures 1 and 6 and the case results are derived from EMC NEMS price data; the CC BY licence does not grant any right in the underlying EMC data, which remain under EMC's terms.
+PVGIS data (sim/data/pvgis_*.json and the weather file derived from them): (c) European Union, reused with attribution.
+DOE commercial reference building data (sources/doe_miami_*.csv): US Department of Energy, via OpenEI.
+EMC price files, the BCA workbook and saved web pages are not included; see README.md.
+Third-party inputs remain under their providers' terms.

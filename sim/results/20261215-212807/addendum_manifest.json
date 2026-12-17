@@ -1,0 +1,42 @@
+{
+ "created_sgt": "2026-12-15 22:02",
+ "parent_run": "20261215-212807",
+ "parent_results_sha": "00ec4cedcfa2a4302562a7525393f168bcf2d1ceb6781f552126461a721ee411",
+ "note": "simsg.py/run_all.py unchanged since run (sha must equal manifest.code_sha)",
+ "code_sha_now": {
+  "simsg.py": "15a269478cd00cb4825bbef926cc982fadad6bd26ee06499e856693f2144f332",
+  "run_all.py": "734b50e5050a270a0e9084ec05bcdde6b3d7d96e4445a1eb49aca2d409cf3152",
+  "analyze.py": "9eb2a178a4f1944103a7fa8db4e543be1233469265968228bf56c0b2405b1f9f",
+  "spike_diag.py": "f4341d86f7946d0f3d3380b2b27326ab793479358a396ca895436ebacddb9837",
+  "tests_acceptance.py": "60799aa1fcd8a59b2e1e7b642ec8bd075c76d6f0cf2f12743a7adf0a8d5418c5"
+ },
+ "code_unchanged": true,
+ "files_sha": {
+  "results/20261215-212807/spike_diag.json": "8c934a05180c163e5a56215f1f155e3513649fbe5c0c0e53f620174b1e1a2994",
+  "results/20261215-212807/summary.csv": "e13d114b460e8f5bbef4e7783b766542472be9ffcb889b4b18a0c565359bd035",
+  "results/20261215-212807/key_numbers.json": "0ffb2c5afdeb2d4557a98e7edc948eb3254d7ebd8cdbc4cca5cc6e946537b995",
+  "results/20261215-212807/sensitivity_summary.csv": "0f4421f66914cc13c3f3c9c827f9b8cebdfa8f67eac00cb669eaac6d18ef031e",
+  "results/20261215-212807/tests_acceptance_output.txt": "c432920fc1a15d23b119e8a771f9ef0fb100d48137654f10a2898bddbd6a1dc3",
+  "results/20261215-212807/hourly_HOT_T1_REG_SCT_rho0.60.npz": "c13662a80675dbea07a7f5648dc91bd243088d37c3f2738e1a172a20e58c2994",
+  "results/20261215-212807/hourly_HOT_T2_FIX_ECIS_rho0.60.npz": "970faf8c29b09b3337dc50f91a19e7044abecc5aa7a22c318c071a0d010412bd",
+  "results/20261215-212807/hourly_HOT_T4_WHS_rho0.60.npz": "1cc7ff6fe33eeb6bd78eaa5b2067fa1342a2ad7adea577816ebfc83aa808c14d",
+  "results/20261215-212807/hourly_OFF_T1_REG_SCT_rho0.60.npz": "d891b2af2cf430d12a915dfd6a7e3aa1d0dfc795c77facea9e90bf3242c5a4b0",
+  "results/20261215-212807/hourly_OFF_T2_FIX_ECIS_rho0.60.npz": "59771e4913e2de2625028dc6421c969bafb12be2c04b074dfcb39acd83fab3fa",
+  "results/20261215-212807/hourly_OFF_T4_WHS_rho0.60.npz": "43a6b8e41afc21b6a8a0e3938d5374f557f17870926740fa42be20fc44c73a2e",
+  "results/20261215-212807/hourly_RET_T1_REG_SCT_rho0.60.npz": "bb1fb0d0d8469f945149ad0ba8e3b322fea2289c8afcbbedc27ebad240fdff05",
+  "results/20261215-212807/hourly_RET_T2_FIX_ECIS_rho0.60.npz": "9529af6f4fd313cf189e4e2987027fea85df856518d1ea4c5ba172f2055d17b5",
+  "results/20261215-212807/hourly_RET_T4_WHS_rho0.60.npz": "21fbd3e74758897c5fc3ab9120c0eedbaa0f2d7da2df909e253192c82e39e92b",
+  "../figs/fig1_inputs.png": "d05b7ebc2c45f05ca77b2f0cb20db7d807c3728c11562917189c20321d3e4680",
+  "../figs/fig2_roof_util.png": "e422236df1acf0be9e55b7da9c746557b2926060ff30cbeefc07a461a5a0d626",
+  "../figs/fig3_selfcons.png": "cb4ca8336b43ec1d33eb30fb8083a03cdd538a43a2cae7392ac75f62b801d7bc",
+  "../figs/fig4_breakeven.png": "3b2664d82dc993dd52bfc1b0742a780d977ae6911cdd2846d967bbf19882ec6c",
+  "../figs/fig5_battsize.png": "725d74b1c8f322cdc91f913b3140d7dae85866756bc562ff72dac40c1ffe649e",
+  "../figs/fig6_week.png": "b0de38d0d04cb92847f285428f728a1f7277d68de6cb4d285ea514824654da3d",
+  "../figs/fig7_pvyear.png": "05d969c7eeb9052b53b489e057bed2dee9e15a8549388eb54f3757c932320a68"
+ },
+ "v4_changes": {
+  "analyze.py": "fig5 y-axis label split onto two lines (no change to data); new sha 91896c521b62f1abe169de02e472640813226bbdd1ae6b8b711e19b4784e215b",
+  "../figs/fig5_battsize.png": "96a12dcae8bf92045944f1ac1bf9499744c653f6d10fff9cf7acd6eb60c75dc6",
+  "removed": "../sources/miami_largeoffice.csv (118-byte HTTP 403 page saved by a failed download; never used)"
+ }
+}

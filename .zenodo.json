@@ -1,0 +1,23 @@
+{
+  "title": "Simulation code, data and results: Rooftop PV-battery sizing for Singapore commercial buildings: the roles of roof area and export compensation",
+  "upload_type": "dataset",
+  "description": "Reproduction package (version 4) for the manuscript 'Rooftop PV-battery sizing for Singapore commercial buildings: the roles of roof area and export compensation'. Contains the hourly linear-programming model (Python, SciPy/HiGHS), PVGIS-ERA5 hourly PV inputs (2005-2023), DOE commercial reference load profiles, the 1551-record run 20261215-212807 with acceptance checks, figures, and three addenda: load-shape checks, a discharge-cost stress test and resolution and threshold checks. EMC NEMS half-hourly price files and the BCA benchmark workbook are not redistributed; download steps and SHA-256 checksums are provided.",
+  "creators": [
+    {
+      "name": "Wang, Gang",
+      "affiliation": "WG Solar Pte Ltd, Singapore",
+      "orcid": "0009-0005-6614-9558"
+    }
+  ],
+  "keywords": [
+    "photovoltaics",
+    "battery storage",
+    "linear programming",
+    "Singapore",
+    "electricity tariff",
+    "self-consumption"
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "version": "4"
+}
